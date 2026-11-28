@@ -18,7 +18,7 @@
 ### 💫 About Me
 - 🎓 **Cybersecurity Graduate** from Tafila Technical University (Ranked **1st in Class** with 81.63%)
 - ⚖️ **Technical GRC Focus:** Leveraging hands-on technical expertise in **SOC Operations**, **Digital Forensics (DFIR)**, and **Penetration Testing** to build effective **Governance, Risk, and Compliance (GRC)** frameworks, security policies, and risk assessments
-- 🔭 Developer of **ForenLite** — a Python-based Windows Remote Digital Forensics Tool with live volatile data acquisition, TLS/SSL encryption & SHA-256 evidence integrity verification
+- 🔭 Creator of **Remote ForenLite** *(Proprietary Graduation Project — Excellent Grade)*: A Windows live volatile data acquisition and remote forensic triage solution
 - 🌱 Enrolled in the **600-hour Digital Forensics & Cybersecurity Program** at **DarbTech (Future Skills Fund)** & trained in **NCSC Masar Program** (SOC & DFIR)
 - 🏆 **TryHackMe Level 12** (118+ practical labs completed) | **Top 150 Finalist** in Queen Rania Award for Entrepreneurship
 - 📫 Reach me at: **rawannasef33@gmail.com**
@@ -43,12 +43,12 @@
 | **[Enterprise Active Directory SOC Lab](https://github.com/rawan03-ron/Active-Directory-SOC-Wazuh-Lab)** | `Wazuh SIEM` • `Sysmon` • `Active Directory` | Real-time threat detection, endpoint telemetry monitoring, and alert correlation |
 | **[Breach Incident Response (`MITRE D3FEND`)](https://github.com/rawan03-ron/Bazaarjo-Breach-Incident-Response-D3FEND)** | `MITRE D3FEND` • `Incident Response` | Defensive countermeasure mapping, containment strategy, and eradication workflow |
 | **[Automated ATO & Brute-Force Investigation](https://github.com/rawan03-ron/Automated-Account-Takeover-ATO-Threat-Hunting)** | `SIEM Hunting` • `SOC & GRC` | Threat hunting for credential stuffing/ATO attacks linked with access control policies |
-| **[APT29 & Lumma Stealer CTI Profiling](https://github.com/rawan03-ron/APT29-Threat-Intelligence-MITRE-ATT-CK-Profile)** | `MITRE ATT&CK` • `CTI` • `YARA` | Adversary TTP profiling, threat intelligence reporting, and custom detection engineering |
+| **[APT29 Strategic & Technical CTI Profile](https://github.com/rawan03-ron/APT29-Threat-Intelligence-MITRE-ATTACK-Profile)** | `MITRE ATT&CK` • `CTI` • `GRC Hardening` | SolarWinds vs. Cloud Identity campaign analysis, ATT&CK heatmap, and GRC controls |
 
 #### 3️⃣ Digital Forensics & Malware Analysis (DFIR)
 | Project | Tools & Artifacts | Focus Area |
 | :--- | :--- | :--- |
-| **[ForenLite — Remote Forensics Tool (`Capstone`)](https://github.com/rawan03-ron/capstone_project)** | `Python` • `TLS/SSL` • `SHA-256` | Graduation project (Excellent grade): Windows live volatile data acquisition with integrity hashing |
+| **[End-to-End Triage & Log Security Analyzer](https://github.com/rawan03-ron/capstone_project)** | `Python` • `DFIR Triage` • `Log Analysis` | Automated forensic artifact collection and security log triage pipeline |
 | **[Volatile Memory Forensics Investigation](https://github.com/rawan03-ron/Bazaarjo-Memory-Forensics-Volatility3-Investigation)** | `Volatility 3` • `Memory Dump` | Uncovering masquerading processes, C2 beacons, RWX code injection & carved artifacts |
 | **[Disk & Workstation Artifact Forensics](https://github.com/rawan03-ron/Bazaarjo-Disk-Forensics-Autopsy-Investigation)** | `Autopsy` • `Windows Artifacts` | Timeline analysis, browser/registry artifact hunting, and deleted file recovery |
 | **[Network Forensics & DNS Tunneling](https://github.com/rawan03-ron/MediBridge-Network-Forensics-DNS-Tunneling-PCAP)** | `Wireshark` • `PCAP Analysis` | Deep packet inspection to detect covert DNS tunneling data exfiltration |
@@ -60,9 +60,11 @@
 | **[DevSecOps CI/CD & SAST Pipeline](https://github.com/rawan03-ron/DevSecOps-CI-CD-Semgrep-SAST-OWASP-Juice-Shop)** | `Semgrep` • `CI/CD` • `OWASP` | Automated static application security testing (SAST) integrated into development pipelines |
 | **[AppSec Threat Modeling & Code Review](https://github.com/rawan03-ron/AppSec-Threat-Modeling-Design-Review-Bazaarjo)** | `STRIDE` • `Python API` • `OWASP` | Architectural design review, threat modeling, and secure code auditing |
 | **[Linux & Ansible Security Hardening](https://github.com/rawan03-ron/Bazaarjo-Ansible-Security-Hardening-Automation)** | `Ansible` • `CIS Benchmarks` • `Linux` | Automated server hardening, SSH/Sudo lockdown, and configuration compliance |
-| **[Adversary Simulation & Web Pentesting](https://github.com/rawan03-ron/Bazaarjo-Adversary-Simulation-Sliver-C2-MITRE-ATT-CK)** | `Sliver C2` • `Nessus` • `Burp Suite` | Red team emulation, external vulnerability scanning, and SQLi/RCE exploitation |
+| **[External Vulnerability Assessment](https://github.com/rawan03-ron/Bazaarjo-External-Vulnerability-Assessment-Nessus)** | `Nessus` • `Burp Suite` • `OWASP` | Enterprise vulnerability scanning, risk scoring, and web exploitation reporting |
 
 ---
+
+<div align="center">
 
 ### 🛡️ Core Competencies & Tooling
 
@@ -101,17 +103,15 @@
 ---
 
 ### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rawan03-ron&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rawan03-ron&theme=radical&hide_border=false" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rawan03-ron&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=rawan03-ron&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<br/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rawan03-ron&theme=radical&hide_border=false" alt="GitHub Streak" />
+<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rawan03-ron&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 
 ---
 
 ### 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=rawan03-ron&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=rawan03-ron&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+
 </div>
