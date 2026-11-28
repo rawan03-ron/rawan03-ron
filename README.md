@@ -1,9 +1,11 @@
 <div align="center">
 
 # Hi 👋, I'm Rawan Samreen
-### Cybersecurity Graduate | Technical GRC Analyst | SOC Operations & Digital Forensics (DFIR)
+### Cybersecurity Graduate (1st in Class) | Technical GRC Analyst | SOC & DFIR
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rawan-s-194a363a1)
+📍 **Amman, Jordan**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rawan-s-194a363a1)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rawannasef33@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rawan03-ron)
 
@@ -28,17 +30,18 @@
   - Python-based remote forensics desktop tool featuring a dark-mode GUI and manual client agent for live volatile data acquisition with automated **SHA-256 hashing** and **TLS/SSL** encryption.
 - **🛡️ Purple Team Cyber Range — Full Attack, Defense & Remediation Lifecycle (`Masar V10`)**
   - Built a custom vulnerable PHP/Apache e-commerce platform from scratch, executed black-box exploitation (**SQLi**, **RCE File Upload**, **OS CMDi**, **Stored XSS**), reconstructed attack timelines via **Wazuh SIEM**, and applied Git-managed source code patches.
-- **📋 Technical GRC & Compliance Portfolio (ISO 27001 / Risk Management)**
-  - Bridging technical threat detection with governance through security policy drafting, gap analysis, risk registers, and control mapping.
+- **📋 Technical GRC & Compliance Portfolio (`ISO 27005` / `NIST 800-30` / `PDPL`)**
+  - Bridging technical threat detection with governance through enterprise cyber risk assessments, post-breach recovery roadmaps, and NCSC incident notification playbooks.
 
 ---
 
 ### ⚖️ Governance, Risk & Compliance (GRC)
 ![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001-4B0082?style=for-the-badge)
-![NIST CSF](https://img.shields.io/badge/NIST_CSF-1E3A8A?style=for-the-badge)
-![Risk Assessment](https://img.shields.io/badge/Risk_Management-6A0DAD?style=for-the-badge)
-![Security Policies](https://img.shields.io/badge/Security_Policies_&_Auditing-312E81?style=for-the-badge)
-![Incident Response](https://img.shields.io/badge/IR_Playbooks-5B21B6?style=for-the-badge)
+![ISO 27005](https://img.shields.io/badge/ISO%2FIEC_27005-5B21B6?style=for-the-badge)
+![NIST CSF](https://img.shields.io/badge/NIST_CSF_&_800--30-1E3A8A?style=for-the-badge)
+![PDPL](https://img.shields.io/badge/Jordan_PDPL_&_PCI_DSS-6A0DAD?style=for-the-badge)
+![Risk Assessment](https://img.shields.io/badge/Risk_Management-312E81?style=for-the-badge)
+![Incident Response](https://img.shields.io/badge/NCSC_IR_Playbooks-4338CA?style=for-the-badge)
 
 ### 🔍 Digital Forensics & DFIR Arsenal
 ![ForenLite](https://img.shields.io/badge/ForenLite-Python_DFIR-6A0DAD?style=for-the-badge)
